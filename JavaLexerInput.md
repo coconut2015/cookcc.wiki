@@ -4,7 +4,7 @@
 
 `@Shortcut` is used to specify a single frequently used pattern can be re-used in actual lexical patterns.  Multiple `@Shortcut` can be defined using `@Shortcuts` annotation.  Just specify it on any functions.  The order of shortcut is not important and it is possible to contain references to other shortcuts.  Just be careful not to create cyclic references.
 
-```
+```java
 	@Shortcuts ( shortcuts = {
 		@Shortcut (name="nonws", pattern="[^ \\t\\n]"),
 		@Shortcut (name="ws", pattern="[ \\t]")
@@ -29,7 +29,7 @@ None of the functions can be `private`, since they are called from the generated
 
 This is the most simple case.  The lexer would call this function and then move on to matching the next potential pattern.  For example:
 
-```
+```java
 	@Lex (pattern = "[ \\t\\r\\n]+")
 	protected void ignoreWhiteSpace ()
 	{
@@ -44,7 +44,7 @@ In this case, `@Lex` needs to contain the terminal token that would be returned.
 
 We have to specify the terminal in String due to the technical limitation.
 
-```
+```java
 	@Lex (pattern="[0-9]+", token="INTEGER") 
 	protected Integer parseInt ()
 	{
@@ -67,7 +67,7 @@ We have to specify the terminal in String due to the technical limitation.
 
 In this case, the lexer would return the value.  For example:
 
-```
+```java
 	@Lex (pattern="[(){}.]")
 	protected int parseSymbol ()
 	{
@@ -79,7 +79,7 @@ Be extra careful if the return value is used as terminals in the parser.  Values
 
 Note that when `<<EOF>>` is encountered, it is necessary to return a value or the lexer would get into an infinite loop.  There are a number of ways of doing so:
 
-```
+```java
 	@Lex (pattern = "<<EOF>>", token = "$")
 	protected void parseEOF ()
 	{
@@ -88,7 +88,7 @@ Note that when `<<EOF>>` is encountered, it is necessary to return a value or th
 
 Or you can simply do
 
-```
+```java
 	@Lex (pattern = "<<EOF>>")
 	protected int parseEOF ()
 	{
