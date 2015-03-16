@@ -8,8 +8,9 @@ CookCC Lexer has the following features.
 
 CookCC supports DFA tables for 8-bit and 16-bit characters.  16-bit character tables are intended for unicode support.  Currently, the following table formats are supported.
 
-| `full` | A full table.  Very memory intensive. |
+| Format | Description |
 |:-------|:--------------------------------------|
+| `full` | A full table.  Very memory intensive. |
 | `ecs` | A much smaller table using equivalent classes. |
 | `compressed` | An even smaller table in most cases at some performance cost. |
 
@@ -38,7 +39,8 @@ CookCC at present only handles either fixed head (e.g., `abc/xyz` or `abc/x*z`) 
 
 The following features are yet to be implemented:
 
-| yyMore | Make the current string available for the next time. |
+| Feature | Description |
 |:-------|:-----------------------------------------------------|
+| yyMore | Make the current string available for the next time. |
 | REJECT | Reject a token and go to the next available accept case. |
 | Variable trail context | This feature is related to REJECT. |
