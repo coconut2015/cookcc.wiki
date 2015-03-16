@@ -26,6 +26,7 @@ For input files such as `*.xcc`, the typical setup is.
 ```
 
 The attributes of `<cookcc>` are the following:
+
 | **Attribute** | **Description** |
 |:--------------|:----------------|
 | **src** | the input file. |
