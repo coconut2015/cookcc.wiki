@@ -37,6 +37,7 @@ CookCC at present only handles either fixed head (e.g., `abc/xyz` or `abc/x*z`) 
 ## TODO List ##
 
 The following features are yet to be implemented:
+
 | yyMore | Make the current string available for the next time. |
 |:-------|:-----------------------------------------------------|
 | REJECT | Reject a token and go to the next available accept case. |
