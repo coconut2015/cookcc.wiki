@@ -35,6 +35,7 @@ A sample XML for the `<lexer>` section looks like:
 
 ### `<lexer>` ###
 Options for the lexer are specified as attributes of the `<lexer>` tag.
+
 | **Attribute** | **Description** |
 |:--------------|:----------------|
 | **`table`** | The DFA table format.  Can be one of `"ecs"`, `"full"`, `"compressed"` options.  Command line options can override the choice here.  |
