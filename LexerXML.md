@@ -3,7 +3,7 @@
 ## Example ##
 A sample XML for the `<lexer>` section looks like:
 
-```
+```xml
 	<lexer table="ecs">
 		<shortcut name="nonws">[^ \t\r\n]</shortcut>
 		<shortcut name="word">{nonws}+</shortcut>
