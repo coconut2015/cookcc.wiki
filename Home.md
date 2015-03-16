@@ -8,8 +8,9 @@ CookCC requires JRE 1.5+ to run, although the generated Java code can be compile
 
 ## Command Line Options ##
 
-| `-help` | Display available command line options. |
+| Option | Description |
 |:--------|:----------------------------------------|
+| `-help` | Display available command line options. |
 | `-lang <language>` | Select the output language.  Default is java.  |
 | `-quiet` | Suppress console messages. |
 | `-debug` | Generate debugging code.  The effect depends on the target language code generator. |
