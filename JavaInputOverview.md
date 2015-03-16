@@ -14,7 +14,7 @@ First, add CookCC jar file to your project path.  This jar file is only required
 
 `@CookCCOption` is used to mark a class that uses the generated lexer/parser.  In the following example, we mark the `Calculator` class.
 
-```
+```java
 import org.yuanheng.cookcc.*;
 
 @CookCCOption (lexerTable = "compressed", parserTable = "compressed")
@@ -26,7 +26,7 @@ public class Calculator extends Parser
 
 The generated class is actually the parent class of `Calculator`, in this case, `Parser` class (which needs to be in the same package as `Calculator`).  Since we haven't really generated this class yet, so what we needed to do to work on the `Calculator` class without the error in editor (assuming that you are using a decent Java IDE such as Eclipse or IntelliJ IDEA) is to create an empty `Parser.java` like the following code.
 
-```
+```java
 /* Copyright (c) 2008 by Heng Yuan */
 import org.yuanheng.cookcc.CookCCByte;
 
@@ -57,7 +57,7 @@ To specify the precedence and the type, mark a token with `@TokenGroup` and set 
 
 You can use [static import](http://java.sun.com/j2se/1.5.0/docs/guide/language/static-import.html) to avoid typing `TokenType.LEFT` and only need to type `LEFT`.  I dislike static import, and I copy/paste code anyways.  So it doesn't really matter.
 
-```
+```java
 	@CookCCToken
 	static enum Token
 	{
