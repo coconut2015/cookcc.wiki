@@ -1,8 +1,8 @@
 # CookCC Documentation #
 
-CookCC is a [lexer](http://en.wikipedia.org/wiki/Lexical_analysis) and [parser](http://en.wikipedia.org/wiki/Parsing) ([LALR (1)](http://en.wikipedia.org/wiki/LALR_parser)) generator project, combined.  It is written in Java, but the [target languages](TargetLanguages.md) can vary.  It uses a template approach to generate source codes, so it is quite easy to add a new target language.  CookCC also comes with a suite of [test cases](http://code.google.com/p/cookcc/source/browse/trunk/tests/) to assist creating and testing new target languages.
+CookCC is a [lexer](http://en.wikipedia.org/wiki/Lexical_analysis) and [parser](http://en.wikipedia.org/wiki/Parsing) ([LALR (1)](http://en.wikipedia.org/wiki/LALR_parser)) generator project, combined.  It is written in Java, but the [target languages](TargetLanguages) can vary.  It uses a template approach to generate source codes, so it is quite easy to add a new target language.  CookCC also comes with a suite of [test cases](http://code.google.com/p/cookcc/source/browse/trunk/tests/) to assist creating and testing new target languages.
 
-A unique feature of CookCC is allowing lexer/parser to be [specified using Java annotation](JavaInput.md). This feature greatly simplifies and eases the writing of lexer and parser for Java.
+A unique feature of CookCC is allowing lexer/parser to be [specified using Java annotation](JavaInput). This feature greatly simplifies and eases the writing of lexer and parser for Java.
 
 CookCC requires JRE 1.5+ to run, although the generated Java code can be compiled by earlier versions of JDK.
 
