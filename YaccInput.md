@@ -15,7 +15,7 @@ The pattern of non-terminal names recognized by CookCC is `[_a-zA-Z][_a-zA-Z0-9]
 CookCC does not allow embedded action for yacc input at present.  The presence of such grammar would result in parsing error.
 
 An embedded action is like the following:
-```
+```yacc
 	A	: B { /* embedded action */ } C
 		  { /* regular action */ }
 		;
@@ -23,7 +23,7 @@ An embedded action is like the following:
 
 It is equivalent to
 
-```
+```yacc
 	A	: B T C
 		  { /* regular action */ }
 		;
