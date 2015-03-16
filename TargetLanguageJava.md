@@ -20,7 +20,7 @@ Java is the default output language of CookCC.  It can also be selected using th
 ## Code Locations ##
 For codes in `<code name="name"></code>`, their locations in the generated file can be seen in the following example.  If the name is not given, the name is assumed to be "default".
 
-```
+```java
 /* code name = "fileheader" */
 package foo;
 
