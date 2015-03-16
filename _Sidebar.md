@@ -1,28 +1,27 @@
-#summary Table Of Contents
-===== [Documentation] =====
- * [Input]
-   * [JavaInput Java input]
-     * [JavaInputOverview Overview]
-     * [JavaLexerInput Lexer section]
-     * [JavaParserInput Parser section]
-     * [JavaInputCommandLine Command line execution]
-   * [XMLInput XML input]
-     * [LexerXML Lexer section]
-     * [ParserXML Parser section]
-   * [YaccInput Yacc input]
- * [Lexer]
-   * [LexerPatterns Patterns]
-     * [http://www.manpagez.com/man/7/ascii/ ASCII map]
-     * [http://www.unicodemap.org/ Unicode map]
-   * [LexerWarnings Compiler warnings]
- * [Parser]
-   * [ParserErrorRecovery Error recovery]
- * Target languages
-   * [TargetLanguageJava Java]
-   * [TargetLanguagePlain Plain]
-   * [TargetLanguageXML XML]
-   * [TargetLanguageYacc Yacc]
- * [AntTask Ant task]
- * [TroubleShooting Trouble Shooting]
- * [http://code.google.com/p/cookcc/source/browse/trunk/tests/ Test cases]
- * [Internal]
+##### [Documentation](Documentation.md) #####
+  * [Input](Input.md)
+    * [Java input](JavaInput.md)
+      * [Overview](JavaInputOverview.md)
+      * [Lexer section](JavaLexerInput.md)
+      * [Parser section](JavaParserInput.md)
+      * [Command line execution](JavaInputCommandLine.md)
+    * [XML input](XMLInput.md)
+      * [Lexer section](LexerXML.md)
+      * [Parser section](ParserXML.md)
+    * [Yacc input](YaccInput.md)
+  * [Lexer](Lexer.md)
+    * [Patterns](LexerPatterns.md)
+      * [ASCII map](http://www.manpagez.com/man/7/ascii/)
+      * [Unicode map](http://www.unicodemap.org/)
+    * [Compiler warnings](LexerWarnings.md)
+  * [Parser](Parser.md)
+    * [Error recovery](ParserErrorRecovery.md)
+  * Target languages
+    * [Java](TargetLanguageJava.md)
+    * [Plain](TargetLanguagePlain.md)
+    * [XML](TargetLanguageXML.md)
+    * [Yacc](TargetLanguageYacc.md)
+  * [Ant task](AntTask.md)
+  * [Trouble Shooting](TroubleShooting.md)
+  * [Test cases](http://code.google.com/p/cookcc/source/browse/trunk/tests/)
+  * [Internal](Internal.md)
