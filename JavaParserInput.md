@@ -10,7 +10,7 @@ There are also three cases of functions marked using `@Rule`
 
 In this case, the value associated with the non-terminal of the LHS is null.
 
-```
+```java
 	@Rule (lhs = "function", rhs = "function stmt", args = "2")
 	protected void parseFunction (Node node)
 	{
@@ -22,7 +22,7 @@ In this case, the value associated with the non-terminal of the LHS is null.
 
 In this case, the return value is automatically associated with the non-terminal on the LHS.
 
-```
+```java
 	@Rule (lhs = "stmt", rhs = "SEMICOLON")
 	protected Node parseStmt ()
 	{
@@ -34,7 +34,7 @@ In this case, the return value is automatically associated with the non-terminal
 
 This function is used by the grammar start non-terminal to signal the exit of the parser with the particular value.  It can be used by error processing functions as well.
 
-```
+```java
 	@Rule (lhs = "program", rhs = "function")
 	protected int parseProgram ()
 	{
@@ -48,7 +48,7 @@ This function is used by the grammar start non-terminal to signal the exit of th
 
 For example:
 
-```
+```java
 	@Rule (lhs = "stmt", rhs = "VARIABLE ASSIGN expr SEMICOLON", args = "1 3")
 	protected Node parseAssign (String var, Node expr)
 	{
@@ -60,7 +60,7 @@ This will assign the value of symbol `VARIABLE` to the method parameter `String 
 
 Note that the indexes need not be in any specific order. This would be equivalent (indexes and method parameters swapped):
 
-```
+```java
 	@Rule (lhs = "stmt", rhs = "VARIABLE ASSIGN expr SEMICOLON", args = "3 1")
 	protected Node parseAssign (Node expr, String var)
 	{
