@@ -1,4 +1,4 @@
-##### [Documentation](Documentation.md) #####
+##### [Documentation](Home.md) #####
   * [Input](Input.md)
     * [Java input](JavaInput.md)
       * [Overview](JavaInputOverview.md)
