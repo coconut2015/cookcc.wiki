@@ -3,7 +3,7 @@
 ## Example ##
 A sample XML for `<parser>` section looks like:
 
-```
+```xml
 	<parser start="program">
 		<type format="((Node){0})">stmt expr stmt_list</type>
 		<type format="((String){0})">VARIABLE</type>
