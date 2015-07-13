@@ -4,7 +4,7 @@ CookCC is a [lexer](http://en.wikipedia.org/wiki/Lexical_analysis) and [parser](
 
 A unique feature of CookCC is allowing lexer/parser to be [specified using Java annotation](JavaInput). This feature greatly simplifies and eases the writing of lexer and parser for Java.
 
-CookCC requires JRE 1.5+ to run, although the generated Java code can be compiled by earlier versions of JDK.
+CookCC requires JRE 1.7+ to run, although the generated Java code can be compiled by earlier versions of JDK.
 
 ## Command Line Options ##
 
