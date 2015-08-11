@@ -1,5 +1,4 @@
-[[documentation]]
-link:Documentation[Documentation]
+link:Home[Home]
 
 * link:Input[Input]
 ** link:JavaInput[Java input]
