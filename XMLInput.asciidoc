@@ -4,16 +4,16 @@
 
 CookCC contains can generator both lexers and parsers. The input XML
 (http://code.google.com/p/cookcc/source/browse/trunk/src/resources/cookcc.dtd[DTD])
-thus contains a link:LexerXML.asc[lexer] section and a
-link:ParserXML.asc[parser] section. Only one of the two section is
+thus contains a link:LexerXML[lexer] section and a
+link:ParserXML[parser] section. Only one of the two section is
 required. The file extension is `*.xcc`.
 
 There are plenty of examples shown in the
-http://code.google.com/p/cookcc/source/browse/trunk/tests/[test cases].
+https://github.com/coconut2015/cookcc/tree/master/tests[test cases].
 
 toc::[]
 
-== Overview
+= Overview
 
 A sample XML looks like:
 
@@ -49,15 +49,15 @@ http://www.jetbrains.com/idea/[IntelliJ IDEA] can perform on-the-fly XML
 syntax check, automatic tag and attribute suggestions. CookCC also
 checks the validity of the input using the DTD before parsing.
 
-== XML Tag Explanations
+= XML Tag Explanations
 
-=== `<cookcc>`
+== `<cookcc>`
 
 This is the document root of the XML file. It has a single attribute to
 indicate where or not the lexer parses unicode. By default, `unicode` is
 false.
 
-=== `<code>`
+== `<code>`
 
 The `<code>` tag can specify any pieces of code. There can be multiple
 of such tags and it can locate any where directly under `<cookcc>` tag.
@@ -67,7 +67,7 @@ the template being used. For Java output, you can take a look at the
 http://code.google.com/p/cookcc/source/browse/trunk/src/resources/templates/java/class.ftl[Java
 output template] to get a rough idea.
 
-=== `<tokens>`
+== `<tokens>`
 
 Simply a list of string names. They can be separated by spaces, tabs or
 new lines.
