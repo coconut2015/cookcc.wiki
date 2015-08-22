@@ -1,0 +1,21 @@
+= Input Encoding Detection
+:toc:
+:toc-placement!:
+
+toc::[]
+
+= Encoding Detection
+Encoding detection is mostly a guess work.
+
+* https://en.wikipedia.org/wiki/Byte_order_mark[BOM] is obviously the most useful in detecting the input incoding stream.
+* http://www.w3.org/TR/REC-xml/#charencoding[XML] has encoding delcaration.
+* http://www.w3.org/TR/html5/syntax.html#encoding-sniffing-algorithm[HTML] has an encoding sniffing algorithm.
+
+[[Java]]
+= Java Libraries
+
+* https://code.google.com/p/juniversalchardet/[juniversalchardet]
+* http://jchardet.sourceforge.net/[jChardet]
+* http://cpdetector.sourceforge.net/[cpdetector]
+* http://userguide.icu-project.org/conversion/detection[ICU4J]
+* http://tika.apache.org/[Apache Tika] - uses a combination of above libraries.
