@@ -106,7 +106,7 @@ example] is provided.
 CookCC can generate tables for 16-bit characters.  The default input
 handling though is not clever enough to detect the encoding of the input.
 
-See link:Input Encoding Detection[Input Encoding Detection] for more details.
+See link:Input-Encoding-Detection[Input Encoding Detection] for more details.
 
 === Performance
 
