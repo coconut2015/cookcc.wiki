@@ -17,7 +17,7 @@ class path) to your `build.xml` so that Ant recognizes `<cookcc>`.
 
 = Generic CookCC Input
 
-For input files such as `*.xcc`, the typical setup is.
+For input files such as `*.xcc`, the typical setup is:
 
 [source,xml]
 ----
@@ -33,7 +33,7 @@ The attributes of `<cookcc>` are the following:
 [options="header",]
 |====
 | Attribute | Description
-| `src` | the input file.
+| `src` | The input file.
 | `lang` | Same as `-lang` command line option. Select the output language. The default is `java`
 | `analysis` | Same as `-analysis` command line option.
 | `lexertable` | Same as `-lexertable` command line option.
@@ -44,13 +44,17 @@ The attributes of `<cookcc>` are the following:
 Additional language specific options can be specified using the nested
 `<option>` tag.
 
-= Annotation Processing Tool (APT)
+= Java Input
 
 If the input file specified in the `src` attribute has the `.java`
-extension, APT mode is assumed.
+extension, either the old
+link:http://java.sun.com/j2se/1.5.0/docs/guide/apt/GettingStarted.html[Java APT]
+or the new
+link:https://www.jcp.org/en/jsr/detail?id=269[Pluggable Annotation Processing API]
+is used to extract lexer / parser grammar from the Java annotations, depending
+on the compiler version.
 
-To run CookCC with the Annotation Processing Tool (APT), the typical
-setup is
+The typical setup is
 
 [source,xml]
 ----
