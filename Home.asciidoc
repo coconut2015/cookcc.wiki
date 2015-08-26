@@ -14,7 +14,7 @@ A unique feature of CookCC is allowing lexer/parser to be
 link:JavaInput.asc[specified using Java annotation]. This feature greatly
 simplifies and eases the writing of lexer and parser for Java.
 
-CookCC requires JRE 1.5+ to run, although the generated Java code can be
+CookCC requires JRE 1.6+ to run, although the generated Java code can be
 compiled by earlier versions of JDK.
 
 = Command Line Options
